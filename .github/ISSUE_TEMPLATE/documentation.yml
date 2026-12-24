@@ -1,0 +1,31 @@
+name: Documentation correction
+description: Report an unclear instruction or an outdated example.
+title: "[Docs] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report may become public. For account, device or security problems, use private support.
+        Keep personal details, machine names, logs, screenshots, sign-in links and codes out of this form.
+  - type: input
+    id: page
+    attributes:
+      label: Page and heading
+      description: Give the public document name and section only.
+      placeholder: Connection guide, Linux over SSH
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should the guide explain?
+      description: Describe the missing step or correction using a generic example.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public information
+      options:
+        - label: I removed personal information, secrets and private device details.
+          required: true
