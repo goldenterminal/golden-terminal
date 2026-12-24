@@ -8,11 +8,16 @@ Connect the AI assistant you already use to a computer or server you’re author
 
 [Get started](docs/connection.md) · [Inspect the scripts](docs/verify.md) · [Review permissions](docs/trust.md) · [Try an example](examples.md)
 
-## What can I inspect before I connect?
+## Is Golden Terminal open source?
 
-Both temporary clients are readable scripts. You can [download them without running them](docs/verify.md), compare their SHA-256 hashes and inspect how they start commands and return results. Windows uses PowerShell. macOS and Linux share a shell script.
+The two [temporary session clients](https://github.com/goldenterminal/golden-terminal-client) are open source under the [MIT license](https://github.com/goldenterminal/golden-terminal-client/blob/main/session/LICENSE). The hosted service and persistent agent remain closed source. The MIT license covers only the two scripts listed below. It does not cover the documentation or branding.
 
-**Is Golden Terminal open source?** The hosted service and persistent agent are closed source. We plan to release the two temporary clients separately under MIT. This repository contains documentation, examples and checksums. The planned MIT license covers only the two scripts.
+| Platform | Inspect the source | Verify the download |
+| --- | --- | --- |
+| Windows | [session.ps1](https://github.com/goldenterminal/golden-terminal-client/blob/main/session/session.ps1) | [PowerShell instructions](docs/verify.md#windows) |
+| macOS and Linux | [session.sh](https://github.com/goldenterminal/golden-terminal-client/blob/main/session/session.sh) | [Shell instructions](docs/verify.md#macos-and-linux) |
+
+Before you connect, [download the script without running it](docs/verify.md) and compare its SHA-256 hash with the [client checksums](https://github.com/goldenterminal/golden-terminal-client/blob/main/SHA256SUMS). You can review how the script receives commands, runs them and returns results to your assistant.
 
 > [!IMPORTANT]
 > A command can read or change anything your terminal account can access. Output can reach your AI provider. Use a standard account on a test machine first. Asking for a read-only check in chat does not enforce read-only access.
